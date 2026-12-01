@@ -1,9 +1,9 @@
 # A New GNOME Environment
 ## Screenshot
 
-![G6 0.1 Desktop](screenshots/screenshot.png)
+![G6 0.0 Desktop](screenshots/screenshot.png)
 
-### G6 0.1 — A New GNOME Environment
+### G6 0.0 — A New GNOME Environment
 
 G5 5.1 is an independent desktop environment built on GNOME Shell.
 
